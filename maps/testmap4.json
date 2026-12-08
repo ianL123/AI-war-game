@@ -1,0 +1,67 @@
+{
+  "terrain": [
+    "....",
+    "....",
+    "....",
+    "FFFF",
+    "FFFF",
+    "FFFF",
+    "FFFF",
+    "FFFF",
+    "....",
+    "....",
+    "...."
+  ],
+  "units": [
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 0
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 3
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 6
+    },
+    {
+      "team": 0,
+      "type": "tank",
+      "pos": 7
+    },
+    {
+      "team": 0,
+      "type": "tank",
+      "pos": 9
+    },
+    {
+      "team": 1,
+      "type": "tank",
+      "pos": 33
+    },
+    {
+      "team": 1,
+      "type": "tank",
+      "pos": 39
+    },
+    {
+      "team": 1,
+      "type": "elite",
+      "pos": 38
+    },
+    {
+      "team": 1,
+      "type": "elite",
+      "pos": 43
+    },
+    {
+      "team": 1,
+      "type": "elite",
+      "pos": 40
+    }
+  ]
+}

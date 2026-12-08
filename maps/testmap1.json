@@ -1,0 +1,150 @@
+{
+  "terrain": [
+    "...............",
+    "=..F..FF......=",
+    ".=FFF.FF......=",
+    ".==.F.FC....==.",
+    "...====CCC===..",
+    "FMM.....CC.....",
+    "..MM....MC.....",
+    "..MM...MMM.....",
+    "...MMMMMMMMM..."
+  ],
+  "units": [
+    {
+      "team": 1,
+      "type": "tank",
+      "pos": 27
+    },
+    {
+      "team": 1,
+      "type": "tank",
+      "pos": 28
+    },
+    {
+      "team": 1,
+      "type": "tank",
+      "pos": 43
+    },
+    {
+      "team": 1,
+      "type": "tank",
+      "pos": 58
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 26
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 41
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 56
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 71
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 25
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 40
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 70
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 85
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 101
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 100
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 84
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 105
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 120
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 121
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 72
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 106
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 54
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 69
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 102
+    },
+    {
+      "team": 0,
+      "type": "tank",
+      "pos": 91
+    },
+    {
+      "team": 0,
+      "type": "tank",
+      "pos": 82
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 73
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 87
+    }
+  ]
+}

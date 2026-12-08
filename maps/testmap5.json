@@ -1,0 +1,228 @@
+{
+  "terrain": [
+    ".....======================.",
+    "....MMMMMMMMMMMMMMMMMMMM..=C",
+    "....MMMMMMMMMMMMMMMMMMMM...C",
+    "...FFFFFFFFFFFFFFFFFFFFF...C",
+    "....MMMMMMMMMMMMMMMMMMMM...C",
+    "....MMMMMMMMMMMMMMMMMMMM..=C",
+    ".....======================."
+  ],
+  "units": [
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 69
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 71
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 125
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 127
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 4
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 31
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 30
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 59
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 58
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 86
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 3
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 115
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 143
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 172
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 85
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 114
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 142
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 171
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 2
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 29
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 28
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 57
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 84
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 113
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 141
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 170
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 140
+    },
+    {
+      "team": 1,
+      "type": "elite",
+      "pos": 111
+    },
+    {
+      "team": 1,
+      "type": "tank",
+      "pos": 89
+    },
+    {
+      "team": 1,
+      "type": "tank",
+      "pos": 91
+    },
+    {
+      "team": 1,
+      "type": "tank",
+      "pos": 93
+    },
+    {
+      "team": 1,
+      "type": "tank",
+      "pos": 90
+    },
+    {
+      "team": 1,
+      "type": "tank",
+      "pos": 94
+    },
+    {
+      "team": 1,
+      "type": "tank",
+      "pos": 92
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 55
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 83
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 139
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 167
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 97
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 99
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 110
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 82
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 138
+    }
+  ]
+}

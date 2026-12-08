@@ -1,0 +1,75 @@
+{
+  "terrain": [
+    "C=.MF.F..M..F.F",
+    ".==..MFFF......",
+    "...==.M........",
+    "....==.F.F.....",
+    ".....M===F..MM.",
+    "F.F.....==....F",
+    "...M......==...",
+    "MM.FM.M....==..",
+    ".M.FF...F....=C"
+  ],
+  "units": [
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 1
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 133
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 15
+    },
+    {
+      "team": 1,
+      "type": "elite",
+      "pos": 119
+    },
+    {
+      "team": 0,
+      "type": "tank",
+      "pos": 16
+    },
+    {
+      "team": 1,
+      "type": "tank",
+      "pos": 118
+    },
+    {
+      "team": 0,
+      "type": "infantry",
+      "pos": 2
+    },
+    {
+      "team": 1,
+      "type": "infantry",
+      "pos": 132
+    },
+    {
+      "team": 0,
+      "type": "elite",
+      "pos": 30
+    },
+    {
+      "team": 1,
+      "type": "elite",
+      "pos": 104
+    },
+    {
+      "team": 0,
+      "type": "tank",
+      "pos": 31
+    },
+    {
+      "team": 1,
+      "type": "tank",
+      "pos": 103
+    }
+  ]
+}
